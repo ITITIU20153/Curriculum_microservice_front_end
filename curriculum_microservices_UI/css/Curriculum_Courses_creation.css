@@ -1,0 +1,119 @@
+
+#coursesWrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h2, h3, h4 {
+    margin: 0 0 8px 0;
+    color: #333;
+}
+
+/* ===== Course ===== */
+.course {
+    border: 2px solid #d0d7de;
+    background: #ffffff;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* ===== Prereq ===== */
+.prereq {
+    border: 1px solid #cfd8dc;
+    background: #f8fafc;
+    padding: 12px;
+    margin-top: 14px;
+    border-radius: 8px;
+}
+
+/* ===== Containers ===== */
+.prereq-list,
+.prerequisites-list {
+    margin-top: 10px;
+    padding-left: 14px;
+    border-left: 3px solid #e0e0e0;
+}
+
+/* ===== Inputs ===== */
+input {
+    display: block;
+    padding: 8px 10px;
+    margin: 6px 0 12px 0;
+    width: 260px;
+    border-radius: 6px;
+    border: 1px solid #c0c0c0;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4f8cff;
+    box-shadow: 0 0 0 2px rgba(79,140,255,0.15);
+}
+
+/* ===== Buttons ===== */
+button {
+    padding: 6px 12px;
+    margin: 6px 6px 0 0;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* Add buttons */
+.addPrereqBtn,
+.addPrerequisiteCodeBtn,
+#addCourseBtn {
+    background: #4f8cff;
+    color: white;
+}
+
+.addPrereqBtn:hover,
+.addPrerequisiteCodeBtn:hover,
+#addCourseBtn:hover {
+    background: #3b74db;
+}
+
+/* Delete buttons */
+.deleteCourseBtn,
+.deletePrereqBtn,
+.deletePrereqCodeBtn {
+    background: #e74c3c;
+    color: white;
+}
+
+.deleteCourseBtn:hover,
+.deletePrereqBtn:hover,
+.deletePrereqCodeBtn:hover {
+    background: #c0392b;
+}
+
+/* ===== Prerequisite code row ===== */
+.prerequisites-list > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.prerequisites_item {
+    width: 220px;
+}
+
+/* ===== Submit ===== */
+#submitBtn {
+    margin: 24px auto;
+    display: block;
+    background: #2ecc71;
+    color: white;
+    font-size: 15px;
+    padding: 10px 18px;
+}
+
+#submitBtn:hover {
+    background: #27ae60;
+}

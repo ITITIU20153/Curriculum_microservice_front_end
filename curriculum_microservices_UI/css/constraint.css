@@ -1,0 +1,81 @@
+h2 {
+    font-size: 40;
+    text-align: center;
+}
+
+/* From Uiverse.io by felipesntr */ 
+button {
+  border: 2px solid blue;
+  background-color: white;
+  border-radius: 0.9em;
+  cursor: pointer;
+  padding: 0.8em 1.2em 0.8em 1em;
+  transition: all ease-in-out 0.2s;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+#Submitbtn{
+    margin-top: 50px;
+    margin-left: 100px;
+}
+#Backbtn{
+    margin-top: 50px;
+    margin-left: 500px;
+}
+button span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #0071e2;
+}
+
+#constraintTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header */
+#constraintTable thead {
+    background: linear-gradient(135deg, green, #6aa9ff);
+    color: white;
+}
+
+#constraintTable th {
+    padding: 14px 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+/* Body */
+#constraintTable td {
+    padding: 12px;
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* Zebra stripes */
+#constraintTable tbody tr:nth-child(even) {
+    background: #f7faff;
+}
+
+/* Hover row */
+#constraintTable tbody tr:hover {
+    background: #e8f1ff;
+    cursor: pointer;
+}
+
+/* Responsive */
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 10px;
+}

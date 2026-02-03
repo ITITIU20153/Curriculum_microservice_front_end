@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <title>Validation</title>
+        <link rel="stylesheet" href="css/validation.css">
+    </head>
+    <body>
+  <div class="container">
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+      <h2>Curriculum Constraint Validation</h2>
+      <p>Check and monitor curriculum constraints in real-time</p>
+    </header>
+
+    <!-- ===== MAIN ===== -->
+    <div class="main">
+
+      <!-- LEFT: FORM -->
+      <section class="card form-card">
+        <h3>Curriculum Input</h3>
+
+        <label>Curriculum Version</label>
+        <input id="version" type="text">
+
+
+        <button id="submitBtn">Validate</button>
+        <button id="listBtn">Curriculum List</button>
+
+      </section>
+
+      <!-- RIGHT: STATUS -->
+      <section class="card status-card">
+        <h3>Validation Details</h3>
+
+        <div id="statusBadge" class="badge idle">Waiting</div>
+
+        <ul id="statusList" class="status-list">
+          <!-- websocket messages -->
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- ===== LOG ===== -->
+    <section class="card log-card">
+      <h3>Validation Details</h3>
+      <pre id="logBox"></pre>
+    </section>
+
+  </div>
+
+  <script src="js/validation.js"></script>
+  <script src="js/validationWs.js"></script>
+</body>
+
+</html>

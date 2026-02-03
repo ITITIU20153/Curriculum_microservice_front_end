@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constraint Modify</title>
+    <link rel="stylesheet" href="css/curriculumCreation.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Constraint Modify Form</h2>
+
+    <!-- <label>Curriculum Version</label>
+    <input type="text" id="version"> -->
+
+    <label>Maximum Credits In A Semester</label>
+    <input type="number" id="max_credits_in_semester">
+
+    <label>Minimum Credits In A Semester</label>
+    <input type="number" id="min_credits_in_semester">
+
+    <label>Undergraduate</label>
+    <select id="undergraduate">
+        <option value="">-- Select --</option>
+        <option value="engineer">Engineer</option>
+        <option value="bachelor">Bachelor</option>
+    </select>
+
+    <label>Number Of Core</label>
+    <input type="number" id="num_of_core">
+
+    <label>Number Of General</label>
+    <input type="number" id="num_of_general">
+    
+    <label>Number Of Elective</label>
+    <input type="number" id="num_of_elective">
+
+    <button type="submit" id="submitBtn">Submit</button>
+    <button  id="backBtn">Back</button>
+</div>
+<script src="js/constraintModify.js"></script>
+</body>
+</html>
